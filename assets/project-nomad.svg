@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" role="img" aria-labelledby="title desc">
+<title id="title">Route-aware marketplace</title><desc id="desc">Route on a schematic map linking a traveller to available stops and destinations.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D31"/><stop offset="1" stop-color="#111827"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#A78BFA" stop-opacity=".15"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity=".085"/></pattern>
+</defs>
+<rect x="1" y="1" width="638" height="268" rx="16" fill="url(#background)" stroke="#35445A" stroke-width="2"/>
+<rect x="2" y="2" width="636" height="266" rx="15" fill="url(#grid)"/>
+<ellipse cx="330" cy="132" rx="295" ry="130" fill="url(#glow)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g fill="none" stroke="#31455F" stroke-width="12" stroke-linejoin="round"><path d="M50 193 151 101 254 149 341 57 479 89 586 38"/><path d="M89 22 131 79 117 160 196 236"/><path d="M269 24 281 92 393 140 418 237"/><path d="M546 229 493 153 547 97 602 108"/></g>
+<g fill="none" stroke="#58708C" stroke-width="4" stroke-linejoin="round"><path d="M50 193 151 101 254 149 341 57 479 89 586 38"/><path d="M89 22 131 79 117 160 196 236"/><path d="M269 24 281 92 393 140 418 237"/><path d="M546 229 493 153 547 97 602 108"/></g>
+<path d="M50 193 151 101 254 149 341 57 479 89 586 38" stroke="#A78BFA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g fill="#E9DFFF" stroke="#A78BFA" stroke-width="3"><circle cx="50" cy="193" r="8"/><circle cx="254" cy="149" r="8"/><circle cx="479" cy="89" r="8"/></g>
+<g transform="translate(151 101)"><path d="M0 0c-17-17-29-28-29-43a29 29 0 0 1 58 0C29-28 17-17 0 0Z" fill="#29345A" stroke="#A78BFA" stroke-width="2"/><path d="M-10-44h20v13h-20zM-13-45l13-10 13 10" stroke="#E9DFFF" stroke-width="2" fill="none"/></g>
+<g transform="translate(341 57)"><circle r="15" fill="#29345A" stroke="#A78BFA" stroke-width="2"/><path d="M-6 7V-7h7a5 5 0 0 1 0 10h-7" fill="none" stroke="#E9DFFF" stroke-width="2.5"/></g>
+<g transform="translate(586 38)"><circle r="12" fill="#A78BFA"/><path d="m-4 0 3 4 6-8" stroke="#172036" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+<rect x="402" y="190" width="181" height="42" rx="10" fill="#1D2B42" stroke="#7083A0"/>
+<circle cx="422" cy="211" r="5" fill="#A78BFA"/><text x="437" y="217" fill="#D3DFEF" font-size="16" font-weight="700">Route discovery</text>
+</g>
+</svg>
