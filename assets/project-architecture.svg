@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" role="img" aria-labelledby="title desc">
+<title id="title">Architecture studio website</title><desc id="desc">Architectural elevation drawn in the style of a professional blueprint for the client site.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D31"/><stop offset="1" stop-color="#111827"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#E4BC8B" stop-opacity=".15"/><stop offset="1" stop-color="#E4BC8B" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity=".085"/></pattern>
+</defs>
+<rect x="1" y="1" width="638" height="268" rx="16" fill="url(#background)" stroke="#35445A" stroke-width="2"/>
+<rect x="2" y="2" width="636" height="266" rx="15" fill="url(#grid)"/>
+<ellipse cx="330" cy="132" rx="295" ry="130" fill="url(#glow)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g stroke="#8193A6" stroke-width="2" fill="none"><path d="M58 221H588M72 232H574M118 220V102L279 55V220M279 55l178 46v119M457 220v-91l79-20v111"/><path d="M118 102l161-47 178 46M108 95l171-51 191 49M457 128l79-19"/><path d="M142 122h113v72H142zM302 112h129v82H302zM481 148h33v72h-33zM181 122v72m37-72v72m-76-36h113m43-46v82m44-82v82m-84-40h129"/></g>
+<path d="M118 220V102L279 55l178 46v119" fill="none" stroke="#E4BC8B" stroke-width="2.5" stroke-linejoin="round"/>
+<g stroke="#526980" stroke-width="1" fill="none" stroke-dasharray="4 4"><path d="M118 95V32H457v65M279 55V32M536 109V74H457"/></g>
+<path d="M118 27v10m339-10v10" stroke="#A5B7CF" stroke-width="1.5"/>
+<path d="M72 244h496" stroke="#E4BC8B" stroke-width="1.5"/>
+<path d="M84 220v-21l21-29 21 29v21M550 220v-21l18-27 18 27v21" stroke="#68829B" stroke-width="2" fill="none"/>
+<path d="M57 58h29m-14-14v28M568 60h29m-14-14v28" stroke="#E4BC8B" stroke-width="1.5"/>
+</g>
+</svg>
