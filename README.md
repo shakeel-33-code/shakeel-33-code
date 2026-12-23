@@ -1,140 +1,150 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Shakeel Ahamed R — AI and Backend Engineer. Building reliable AI systems and software." width="100%" />
 
-  <br />
-  <br />
+<img src="./assets/profile-banner.svg" alt="Shakeel Ahamed R — AI and Backend Engineer" width="100%" />
 
-  <a href="https://dev.iamshakeelahamedr.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/shakeel-ahamed-r/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:iamshakeelahamedr@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/shakeel-33-code?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+<br />
 
-  <p>Chennai, India &nbsp;·&nbsp; B.Tech, Computer Science and Engineering</p>
+<a href="https://dev.iamshakeelahamedr.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/shakeel-ahamed-r/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:iamshakeelahamedr@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+
+<p>Based in Chennai, India</p>
+
 </div>
 
-## About me
+## About
 
-I'm an **AI Engineer and Software Developer** focused on designing reliable, maintainable AI-enabled products and backend systems. My work spans conversational AI, multimodal retrieval, computer vision, REST APIs, workflow automation, and full-stack applications.
+I'm an **AI Engineer & Software Developer** building multimodal retrieval systems, real-time voice agents, computer vision applications, and scalable backend services.
 
-I approach engineering end to end: from system design and implementation to testing, deployment, observability, and operational reliability. I'm particularly interested in making AI systems grounded, measurable, and safe to operate in real-world environments.
+My approach combines clean architecture, reliable APIs, measurable AI quality, automated testing, and operational observability.
 
-| Engineering domain | Areas of focus |
-| :--- | :--- |
-| **Applied AI & LLM systems** | RAG, AI agents, retrieval orchestration, structured outputs, evaluation, and governance |
-| **Conversational AI** | Real-time voice agents, speech pipelines, tool calling, multilingual workflows, and state management |
-| **Computer vision** | Object detection, OCR, image/video processing, inference pipelines, and validation |
-| **Backend & distributed systems** | API design, relational databases, caching, asynchronous processing, and system integration |
-| **Software engineering** | SOLID principles, clean architecture, automated testing, CI/CD, observability, and release readiness |
+---
 
-## Featured engineering projects
+## Featured projects
 
-### [MultiModelRAG — Multimodal Intelligence Platform](https://github.com/shakeel-33-code/MulitmodelRAG)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shakeel-33-code/MulitmodelRAG"><img src="./assets/project-rag.svg" alt="Multimodal retrieval architecture: SQL, documents, APIs, retrieval and evidence" width="100%" /></a>
+      <h3><a href="https://github.com/shakeel-33-code/MulitmodelRAG">MultiModelRAG</a></h3>
+      <p><strong>Multimodal intelligence platform</strong></p>
+      <p>Unified retrieval across databases, documents, APIs, and image evidence, with hybrid search, analytics, and observability.</p>
+      <p><code>FastAPI</code> <code>Qdrant</code> <code>PostgreSQL</code> <code>Redis</code></p>
+      <sub>Release candidate · <a href="https://github.com/shakeel-33-code/MulitmodelRAG">Repository ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shakeel-33-code/automatic-number-plate-recognition"><img src="./assets/project-anpr.svg" alt="Schematic vehicle with license plate detection and OCR" width="100%" /></a>
+      <h3><a href="https://github.com/shakeel-33-code/automatic-number-plate-recognition">ANPR</a></h3>
+      <p><strong>Computer vision &amp; OCR</strong></p>
+      <p>Plate detection and recognition from images, videos, and ZIP uploads, with a review workspace and Excel reports.</p>
+      <p><code>YOLOv8</code> <code>OpenCV</code> <code>PaddleOCR</code> <code>Streamlit</code></p>
+      <sub>Supervised local validation · <a href="https://github.com/shakeel-33-code/automatic-number-plate-recognition">Repository ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/shakeel-33-code/HaltIndia"><img src="./assets/project-nomad.svg" alt="Illustrated route connecting parking, stays, and a destination" width="100%" /></a>
+      <h3><a href="https://github.com/shakeel-33-code/HaltIndia">NomadGrid <sub>(HaltIndia)</sub></a></h3>
+      <p><strong>Route-aware travel marketplace</strong></p>
+      <p>Journey planning, geospatial discovery, parking, stays, bookings, payments, and host operations.</p>
+      <p><code>Next.js</code> <code>FastAPI</code> <code>PostGIS</code> <code>Valkey</code></p>
+      <sub>Release engineering · <a href="https://github.com/shakeel-33-code/HaltIndia">Repository ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://deexarchitects.com/"><img src="./assets/project-architecture.svg" alt="Architectural elevation illustration for De-Ex Architects" width="100%" /></a>
+      <h3><a href="https://deexarchitects.com/">De-Ex Architects</a></h3>
+      <p><strong>Client website</strong></p>
+      <p>Responsive digital presence for an architecture studio, showcasing its projects and professional services.</p>
+      <p><code>React</code> <code>Vite</code> <code>JavaScript</code> <code>CSS</code></p>
+      <sub>Client delivery · <a href="https://deexarchitects.com/">Visit website ↗</a></sub>
+    </td>
+  </tr>
+</table>
 
-A database-agnostic retrieval and intelligence platform for querying structured data, documents, APIs, and image evidence from a unified workspace.
+## Applied AI work
 
-- Connector-based architecture spanning SQL databases, files, and approved HTTP APIs.
-- Direct, semantic, hybrid, image-evidence, and trend-analysis retrieval modes with structured plans and source-scoped access.
-- Configurable model providers, evidence inspection, indexing, retrieval traces, and operational controls.
+- **Real-time AI Voice Agents** — STS and STT–LLM–TTS architectures, multilingual conversations, state management, and tool integrations.
+- **Multimodal CCTV Intelligence** — pilot combining SQL, semantic retrieval, event-linked images, and trend analytics.
+- **AI Workflow Testing Automation** — scenario generation, workflow validation, API testing, and regression coverage.
+- **Agent-Gov-Shield** *(in progress)* — privacy-preserving LLM middleware, policy-as-code, sensitive-data tokenization, and audit trails.
 
-**Stack:** Python · FastAPI · SQLAlchemy · PostgreSQL · Qdrant · Redis · Groq · Ollama · Docker · GitHub Actions  
-**Status:** Release candidate / active engineering
+<details>
+<summary><strong>Additional projects</strong></summary>
 
-### [Automatic Number Plate Recognition (ANPR)](https://github.com/shakeel-33-code/automatic-number-plate-recognition)
+<br />
 
-A modular computer vision application that transforms vehicle images, recorded video, and ZIP uploads into structured recognition reports for human review.
+- [**VoyaGo**](https://github.com/shakeel-33-code/voyago-travel-app) — travel planning and management using Flutter, Dart, Firebase, and Dialogflow.
+- [**Pitch Perfect**](https://github.com/shakeel-33-code/Final-year-project-cricket-data-analysis) — T20 player analytics and squad prediction using Pandas, scikit-learn, and Power BI.
+- [**News Summarizer**](https://github.com/shakeel-33-code/news-summarizer) — NLP summarization, sentiment analysis, and a Tkinter desktop interface.
 
-- YOLO-based plate detection, OCR, frame sampling, and repeat-sighting consolidation.
-- Streamlit workspace and CLI with annotated media, searchable results, Excel and JSON exports.
-- SOLID-oriented architecture, provider isolation, locked dependencies, and automated verification.
+</details>
 
-**Stack:** Python · Ultralytics YOLOv8 · PyTorch · OpenCV · PaddleOCR · EasyOCR · NumPy · OpenPyXL · Streamlit · Pytest  
-**Status:** Validated for supervised local use; independent field accuracy remains unverified.
+---
 
-### [NomadGrid (HaltIndia) — Road Travel Marketplace](https://github.com/shakeel-33-code/HaltIndia)
-
-A route-aware marketplace platform for road travellers, hosts, and operators, covering journey planning, parking and stays, bookings, and travel services.
-
-- Modular backend with managed identity, geospatial discovery, inventory, reservations, payments, and operational workflows.
-- Next.js web application with traveller, host, and operator workspaces.
-- Versioned APIs, database migrations, CI release gates, and production-readiness controls.
-
-**Stack:** FastAPI · Next.js · TypeScript · PostgreSQL · PostGIS · Valkey · Docker · Playwright  
-**Status:** Release engineering; live integrations and field-pilot evidence remain pending.
-
-### [De-Ex Architects — Client Website](https://deexarchitects.com/)
-
-Designed and developed a responsive public-facing website for an architecture firm, focused on presenting its work and professional services.
-
-**Stack:** React · Vite · JavaScript · HTML · CSS  
-**Status:** Client delivery · [Visit website](https://deexarchitects.com/)
-
-## Professional & ongoing AI work
-
-| Project | Engineering contributions |
-| :--- | :--- |
-| **Real-time AI Voice Agents** | Built speech-to-speech and speech-to-text → LLM → text-to-speech workflows, including session state, VAD, multilingual conversations, tool integrations, and validation. Worked on healthcare appointment and technical support conversational workflows. |
-| **Multimodal CCTV Intelligence** | Developed a pilot for natural-language retrieval over surveillance event data, with SQL queries, semantic retrieval, event-linked images, and trend analytics. |
-| **AI Workflow Testing Automation** | Built scenario-driven automated testing for conversational systems, covering node-level, API, integration, and end-to-end behaviour, expected outputs, and failure-path analysis. |
-| **Agent-Gov-Shield** · *In progress* | Designing LLM governance middleware for sensitive-data detection and tokenization, policy-as-code, human approvals, and privacy-preserving audit trails. Targets HIPAA, GDPR, and SOC 2-aligned control requirements without claiming certification. |
-
-## More projects
-
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| [VoyaGo](https://github.com/shakeel-33-code/voyago-travel-app) | Mobile travel planning and management application | Flutter, Dart, Firebase, Dialogflow |
-| [Pitch Perfect — T20 Squad Prediction](https://github.com/shakeel-33-code/Final-year-project-cricket-data-analysis) | Cricket performance analytics, player recommendation, and interactive dashboards | Python, Pandas, scikit-learn, Power BI |
-| [News Summarizer](https://github.com/shakeel-33-code/news-summarizer) | News article extraction, NLP summarization, sentiment analysis, and desktop interface | Python, NLTK, TextBlob, Tkinter |
-
-## Technical stack
+## Technology toolbox
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,fastapi,django,ts,js,react,nextjs,postgres,mysql,redis,docker,kubernetes,azure,githubactions,git,linux,opencv,pytorch,flutter&amp;perline=10" alt="Selected languages, frameworks, platforms and engineering tools" />
+
+<img src="https://skillicons.dev/icons?i=python,cs,fastapi,django,ts,js,react,nextjs,postgres,mysql,redis,opencv,pytorch,docker,kubernetes,azure,githubactions,git,linux,flutter&amp;perline=10" alt="Python, C sharp, FastAPI, Django, TypeScript, JavaScript, React, Next.js, PostgreSQL, MySQL, Redis, OpenCV, PyTorch, Docker, Kubernetes, Azure, GitHub Actions, Git, Linux, Flutter" />
+
 </div>
 
 <br />
 
-| Category | Technologies & tools |
+**AI & retrieval** — LangChain · Qdrant · FAISS · Groq · Ollama · Embeddings · Flowise  
+**Voice AI** — Pipecat · Deepgram · OpenAI Realtime · Gemini Live  
+**Vision & ML** — YOLOv8 · OpenCV · PyTorch · PaddleOCR · EasyOCR · scikit-learn  
+**Backend & data** — Python · FastAPI · C# · PostgreSQL · Redis · SQLAlchemy  
+**Infrastructure** — Docker · Kubernetes · Helm · Argo CD · GitHub Actions · Azure
+
+<details>
+<summary><strong>Full technical stack</strong></summary>
+
+<br />
+
+| Domain | Technologies |
 | :--- | :--- |
-| **Languages & backend** | `Python` · `C#` · `SQL` · `JavaScript` · `TypeScript` · `FastAPI` · `Django` · `REST APIs` · `Pydantic` · `SQLAlchemy` · `OpenAPI` |
-| **AI & retrieval** | `LangChain` · `RAG` · `Embeddings` · `FAISS` · `Qdrant` · `Groq` · `Ollama` · `Flowise` |
-| **Voice AI** | `Pipecat` · `Deepgram` · `OpenAI Realtime` · `Gemini Live` · `STT/TTS` · `VAD` · `Speech-to-Speech` |
-| **Computer vision & ML** | `OpenCV` · `Ultralytics YOLO` · `PyTorch` · `PaddleOCR` · `EasyOCR` · `scikit-learn` · `NumPy` · `Pandas` |
-| **Data & storage** | `PostgreSQL` · `PostGIS` · `MySQL` · `SQLite` · `Redis` · `Valkey` · `MongoDB` · `MinIO` · `Firebase` |
-| **Frontend & applications** | `React` · `Next.js` · `Vite` · `HTML/CSS` · `Streamlit` · `Flutter` · `Dart` · `Power BI` |
-| **Cloud & DevOps** | `Docker` · `Docker Compose` · `Kubernetes` · `Helm` · `Argo CD` · `GitHub Actions` · `Azure` · `Cloudflare Workers` · `Linux` · `Git` |
-| **Observability & evaluation** | `OpenTelemetry` · `Prometheus` · `Grafana` · `Opik` · `Arize Phoenix` |
-| **Quality & tooling** | `Pytest` · `Playwright` · `Ruff` · `mypy` · `uv` · API testing · integration testing · code review |
+| Backend & APIs | Python, C#, SQL, FastAPI, Django, REST, Pydantic, SQLAlchemy, OpenAPI |
+| AI & retrieval | LangChain, RAG, embeddings, FAISS, Qdrant, Groq, Ollama, Flowise |
+| Voice AI | Pipecat, Deepgram, OpenAI Realtime, Gemini Live, VAD, STT/TTS, speech-to-speech |
+| Computer vision & data science | YOLO, OpenCV, PyTorch, PaddleOCR, EasyOCR, NumPy, Pandas, scikit-learn |
+| Databases & storage | PostgreSQL, PostGIS, MySQL, SQLite, Redis, Valkey, MongoDB, MinIO, Firebase |
+| Frontend & mobile | React, Next.js, TypeScript, JavaScript, Vite, HTML/CSS, Streamlit, Flutter, Dart, Power BI |
+| Cloud & delivery | Docker, Docker Compose, Kubernetes, Helm, Argo CD, Azure, GitHub Actions, Cloudflare Workers, Linux, Git |
+| Observability & quality | OpenTelemetry, Prometheus, Grafana, Opik, Arize Phoenix, Pytest, Playwright, Ruff, mypy, uv, integration and API testing |
+| Exploring | LangGraph, RAGAS, distributed architecture, LLM governance |
 
-Additional areas of study and experimentation: `LangGraph` · `RAGAS` · distributed system design · LLM governance.
+</details>
 
-## Engineering principles
-
-- **Architecture:** clear boundaries, dependency inversion, modular adapters, and maintainable contracts.
-- **Reliability:** predictable failure handling, validated inputs, reproducible environments, and automated regression tests.
-- **AI quality:** grounded answers, traceable evidence, structured model outputs, and measurement of retrieval and inference behaviour.
-- **Security & operations:** least-privilege access, sensitive-data protection, secrets management, telemetry, and CI/CD quality gates.
+---
 
 ## Experience & education
 
-**AI Software Developer — Lumay AI**  
-Developed Python, FastAPI, and C# services for conversational AI, implemented backend integrations and RAG components, created workflow test suites, and contributed to Git-based delivery and deployment practices.
+**AI Software Developer · Lumay AI**  
+Python, FastAPI, and C# backend services, conversational workflows, RAG components, automated tests, and CI/CD.
 
-**B.Tech in Computer Science and Engineering**  
-B.S. Abdur Rahman Crescent Institute of Science and Technology · 2021–2025 · CGPA 8.0/10
+**B.Tech · Computer Science & Engineering**  
+B.S. Abdur Rahman Crescent Institute of Science and Technology · 2021–2025 · 8.0 CGPA
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/shakeel-33-code?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakeel-33-code&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Language breakdown of public GitHub repositories" /></a>
-</p>
+<a href="https://github.com/shakeel-33-code"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shakeel-33-code&amp;bg_color=111827&amp;color=D3DFEF&amp;line=75E6CF&amp;point=60A5FA&amp;area=true&amp;area_color=1B5356&amp;hide_border=true" alt="GitHub contribution activity" width="100%" /></a>
 
-<p align="center">
-  <a href="https://github.com/shakeel-33-code"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shakeel-33-code&amp;bg_color=111827&amp;color=D3DFEF&amp;line=75E6CF&amp;point=60A5FA&amp;area=true&amp;area_color=1B5356&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" /></a>
-</p>
+<details>
+<summary>Repository language breakdown</summary>
+
+<br />
+
+<a href="https://github.com/shakeel-33-code?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakeel-33-code&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Programming language breakdown of public repositories" /></a>
+
+</details>
 
 ---
 
 <div align="center">
-  <strong>Let's build useful, reliable software.</strong>
-  <p><a href="mailto:iamshakeelahamedr@gmail.com">iamshakeelahamedr@gmail.com</a> · <a href="https://www.linkedin.com/in/shakeel-ahamed-r/">LinkedIn</a> · <a href="https://dev.iamshakeelahamedr.workers.dev/">Portfolio</a></p>
+
+**Interested in collaborating on AI systems or backend engineering?**
+
+<a href="mailto:iamshakeelahamedr@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/shakeel-ahamed-r/">LinkedIn</a> · <a href="https://dev.iamshakeelahamedr.workers.dev/">Portfolio</a> · <a href="https://github.com/shakeel-33-code?tab=repositories">All repositories</a>
+
 </div>
