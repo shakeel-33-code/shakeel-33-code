@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Shakeel Ahamed R — AI and Backend Engineer</title>
+  <desc id="desc">Building reliable AI systems, intelligent applications, and scalable backend services.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#101D31"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#75E6CF"/><stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9AAAC0" stroke-opacity=".065"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="21" fill="url(#grid)" stroke="#334155" stroke-width="2"/>
+  <rect x="54" y="52" width="45" height="4" rx="2" fill="url(#accent)"/>
+  <text x="54" y="83" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.1" fill="#75E6CF">AI ENGINEERING  /  BACKEND SYSTEMS</text>
+  <text x="51" y="155" font-family="Arial, Helvetica, sans-serif" font-size="63" font-weight="700" fill="#F1F5F9">Shakeel Ahamed R</text>
+  <text x="55" y="203" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#D3DFEF">Building reliable AI systems and software.</text>
+  <text x="55" y="251" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#A5B7CF">LLM SYSTEMS  ·  COMPUTER VISION  ·  VOICE AI  ·  APIs</text>
+  <g transform="translate(805 40)">
+    <path d="M39 113H86M128 113H171M213 113H260M107 92V52H171M192 134V175H260" stroke="#567492" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M39 113H86M128 113H171M213 113H260" stroke="#75E6CF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="5 7"/>
+    <rect x="0" y="92" width="42" height="42" rx="10" fill="#22344D" stroke="#7794B6"/>
+    <rect x="86" y="92" width="42" height="42" rx="10" fill="#163D45" stroke="#75E6CF" stroke-width="2"/>
+    <rect x="171" y="92" width="42" height="42" rx="10" fill="#193952" stroke="#60A5FA" stroke-width="2"/>
+    <rect x="260" y="92" width="42" height="42" rx="10" fill="#22344D" stroke="#7794B6"/>
+    <rect x="171" y="31" width="42" height="42" rx="10" fill="#22344D" stroke="#7794B6"/>
+    <rect x="260" y="154" width="42" height="42" rx="10" fill="#22344D" stroke="#7794B6"/>
+    <g stroke="#ADC4DF" stroke-width="1.7" stroke-linecap="round" fill="none">
+      <path d="M12 106h18M12 113h12M12 120h18"/>
+      <path d="M274 106h14v14h-14zM278 110h6M278 115h6"/>
+      <path d="M183 45h18v14h-18zM187 49h10M187 53h10"/>
+      <path d="M271 173l8 8 12-13"/>
+    </g>
+    <path d="M99 113h16m-8-8v16" stroke="#75E6CF" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M183 113l6-6 6 6-6 6zM197 113h5" stroke="#8CC7FF" fill="none" stroke-width="2"/>
+    <circle cx="65" cy="113" r="3" fill="#75E6CF"/><circle cx="149" cy="113" r="3" fill="#75E6CF"/><circle cx="235" cy="113" r="3" fill="#75E6CF"/>
+  </g>
+</svg>
